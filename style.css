@@ -1,0 +1,92 @@
+body{
+    margin:0;
+    font-family:"Yu Gothic",sans-serif;
+}
+
+.main{
+    position:relative;
+    width:960px;
+    margin:auto;
+}
+
+.bg{
+    width:100%;
+    display:block;
+}
+
+.front{
+    position:absolute;
+    left:0;
+    top:0;
+
+    /* ←これが重要 */
+    pointer-events:none;
+}
+
+.message{
+    position:absolute;
+    top:40px;
+    left:40px;
+    padding:20px;
+    background:rgba(255,255,255,0.7);
+    color:#cc3366;
+    font-size:26px;
+    font-weight:bold;
+}
+
+/* 蝶 */
+
+.butterfly{
+    position:absolute;
+    width:60px;
+    transition:0.5s;
+}
+
+.b1{
+    left:220px;
+    top:380px;
+}
+
+.b2{
+    left:470px;
+    top:300px;
+}
+
+.b3{
+    left:720px;
+    top:380px;
+}
+
+/* 青い生き物 */
+
+.foo{
+    position:absolute;
+    width:28px;
+    transition:0.5s;
+    z-index:2;
+}
+
+.f1{
+    left:420px;
+    top:205px;
+}
+
+.f2{
+    left:500px;
+    top:225px;
+}
+
+.f3{
+    left:575px;
+    top:195px;
+}
+
+.f4{
+    left:655px;
+    top:245px;
+}
+
+.f5{
+    left:745px;
+    top:215px;
+}
